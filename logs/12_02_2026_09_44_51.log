@@ -1,0 +1,22 @@
+[2026-12-02 09:44:51,147] 22 networksecurity.logging.logger - INFO - Logging system initialized successfully
+[2026-12-02 09:44:52,029] 22 root - INFO - Initiate the data ingestion
+[2026-12-02 09:44:52,029] 107 root - INFO - Data ingestion started
+[2026-12-02 09:47:05,493] 71 root - INFO - Feature store export completed
+[2026-12-02 09:47:05,574] 100 root - INFO - Train and test datasets created successfully
+[2026-12-02 09:47:05,574] 24 root - INFO - Data Initiation Completed
+[2026-12-02 09:47:05,576] 27 root - INFO - Initiate the data Validation
+[2026-12-02 09:47:05,586] 44 root - INFO - Required number of columns: 50
+[2026-12-02 09:47:05,587] 48 root - INFO - Dataframe number of columns: 50
+[2026-12-02 09:47:05,587] 44 root - INFO - Required number of columns: 50
+[2026-12-02 09:47:05,587] 48 root - INFO - Dataframe number of columns: 50
+[2026-12-02 09:47:05,701] 178 root - INFO - Data validation artifact: DataValidationArtifact(validation_status=True, valid_train_file_path='Artifacts/12_02_2026_09_44_52/data_validation/validated/train.csv', valid_test_file_path='Artifacts/12_02_2026_09_44_52/data_validation/validated/test.csv', invalid_train_file_path='Artifacts/12_02_2026_09_44_52/data_validation/invalid/train.csv', invalid_test_file_path='Artifacts/12_02_2026_09_44_52/data_validation/invalid/test.csv', drift_report_file_path='Artifacts/12_02_2026_09_44_52/data_validation/drift_report/report.yaml')
+[2026-12-02 09:47:05,701] 29 root - INFO - Data Validation Completed
+[2026-12-02 09:47:05,701] 33 root - INFO - data Validation Completed
+[2026-12-02 09:47:05,701] 84 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[2026-12-02 09:47:05,701] 90 root - INFO - Starting data transformation
+[2026-12-02 09:47:05,713] 53 root - INFO - Entered get_data_transformer_object method of DataTransformation class
+[2026-12-02 09:47:05,713] 63 root - INFO - Initialized KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[2026-12-02 09:47:05,717] 61 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-02 09:47:05,717] 66 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-02 09:47:05,717] 184 root - INFO - Data transformation artifact: DataTransformationArtifact(transformed_object_file_path='Artifacts/12_02_2026_09_44_52/data_transformation/preprocessing.pkl', transformed_train_file_path='Artifacts/12_02_2026_09_44_52/data_transformation/transformed/train.npy', transformed_test_file_path='Artifacts/12_02_2026_09_44_52/data_transformation/transformed/test.npy')
+[2026-12-02 09:47:05,717] 37 root - INFO - data Transformation completed

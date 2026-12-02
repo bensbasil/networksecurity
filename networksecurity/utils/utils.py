@@ -1,4 +1,3 @@
-
 from typing import Any
 import yaml
 from networksecurity.exception.exception import NetworkSecurityException
@@ -66,5 +65,5 @@ def save_object(file_path: str, obj: object)->None:
             
         logging.info("Exited the save_object method of MainUtils class")
     except Exception as e:
-        raise NetworkSecurityException(e,sys) from e
+        raise NetworkSecurityException(e,sys)
     

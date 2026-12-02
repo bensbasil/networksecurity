@@ -64,6 +64,7 @@ class DataTransformation:
                 f"Initialized KNNImputer with "
                 f"{DATA_TRANSFORMATION_IMPUTER_PARAMS}"
             )
+            
 
             processor = Pipeline(
                 steps=[
@@ -188,4 +189,4 @@ class DataTransformation:
             return data_transformation_artifact
 
         except Exception as e:
-            raise NetworkSecurityException(e, sys) from e
+            raise NetworkSecurityException(e, sys)
