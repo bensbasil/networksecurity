@@ -146,6 +146,19 @@ class DataTransformationConfig:
             training_pipeline.PREPROCESSING_OBJECT_FILE_NAME
         )
 
+class ModelTrainerConfig:
+    def __init__(self,training_pipeline_config:TrainingPipelineConfig):
+        self.model_trainer_dir: str=os.path.join(
+            training_pipeline_config.artifact_dir,training_pipeline.MODEL_TRAINER_DIR_NAME
+        )
+        self.trained_model_file_path: str=os.path.join(
+            self.model_trained_dir, trained_pipeline.MODEL_TRAINER_TRAINED_MODEL_DIR,
+            training_pipeline.MODEL_FILE_NAME
+        )        
+        self.expected_accuracy: float=training_pipeline.MODEL_TRAINER_EXPECTED_SCORE
+        self.overfitting_underfitting_threshold=training_pipeline.MODEL_TRAINER_OVER_FITTING_UNDER_FITTING_THRESHOLD
+
+
 
 """
 Data Validation related constant start with DATA_VALIDATION VAR NAME
@@ -157,3 +170,8 @@ DATA_VALIDATION_INVALID_DIR: str="invalid"
 DATA_VALIDATION_DRIFT_REPORT_DIR: str="drift_report"
 DATA_VALIDATION_DRIFT_REPORT_FILE_NAME: str="report.yaml"
 
+MODEL_TRAINER_DIR_NAME: str = "model_trainer"
+MODEL_TRAINER_TRAINED_MODEL_DIR: str="trained_model"
+MODEL_TRAINER_TRAINED_MODEL_NAME: str="model.pkl"
+MODEL_TRAINER_EXPECTED_SCORE: float="0.6"
+MODEL_TRAINER_OVER_FITTING_UNDERFITTING_THRESHOLD: float=0.05
