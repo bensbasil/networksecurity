@@ -12,7 +12,7 @@ import pandas as pd
 import os
 import sys
 
-from networksecurity.utils.utils import read_yaml_file, write_yaml_file
+from networksecurity.utils.main_utils.utils import read_yaml_file, write_yaml_file
 from networksecurity.constant.training_pipeline import SCHEMA_FILE_PATH
 
 

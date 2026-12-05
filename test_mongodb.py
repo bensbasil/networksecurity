@@ -6,7 +6,6 @@ from pymongo import MongoClient
 load_dotenv()
 
 MONGO_DB_URL = os.getenv("MONGO_DB_URL")
-
 if not MONGO_DB_URL:
     raise ValueError("MONGO_DB_URL is missing from environment variables")
 
