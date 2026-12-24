@@ -1,0 +1,14 @@
+[2026-12-23 21:55:21,494] 22 networksecurity.logging.logger - INFO - Logging system initialized successfully
+[2026-12-23 21:55:24,590] 22 root - INFO - Initiate the data ingestion
+[2026-12-23 21:55:24,590] 179 root - INFO - Data ingestion started
+[2026-12-23 21:55:24,823] 105 databricks.sql.client - WARNING - [WARN] pyarrow is not installed by default since databricks-sql-connector 4.0.0,any arrow specific api (e.g. fetchmany_arrow) and cloud fetch will be disabled.If you need these features, please run pip install pyarrow or pip install databricks-sql-connector[pyarrow] to install
+[2026-12-23 21:55:26,039] 360 databricks.sql.auth.retry - INFO - Received status code 200 for POST request
+[2026-12-23 21:55:26,039] 242 databricks.sql.auth.thrift_http_client - INFO - HTTP Response with status code 200, message: OK
+[2026-12-23 21:55:26,040] 505 databricks.sql.session - INFO - Successfully opened session 01f1feed-75c3-1645-97af-0c983dc868bb
+[2026-12-23 21:55:27,128] 360 databricks.sql.auth.retry - INFO - Received status code 200 for GET request
+[2026-12-23 21:55:27,854] 360 databricks.sql.auth.retry - INFO - Received status code 200 for POST request
+[2026-12-23 21:55:27,854] 242 databricks.sql.auth.thrift_http_client - INFO - HTTP Response with status code 200, message: OK
+[2026-12-23 21:55:27,855] 562 databricks.sql.session - INFO - Closing session 01f1feed-75c3-1645-97af-0c983dc868bb
+[2026-12-23 21:55:28,177] 360 databricks.sql.auth.retry - INFO - Received status code 200 for POST request
+[2026-12-23 21:55:28,177] 242 databricks.sql.auth.thrift_http_client - INFO - HTTP Response with status code 200, message: OK
+[2026-12-23 21:55:29,502] 360 databricks.sql.auth.retry - INFO - Received status code 200 for POST request

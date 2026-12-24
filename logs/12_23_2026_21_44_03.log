@@ -1,0 +1,9 @@
+[2026-12-23 21:44:03,739] 22 networksecurity.logging.logger - INFO - Logging system initialized successfully
+[2026-12-23 21:44:06,201] 22 root - INFO - Initiate the data ingestion
+[2026-12-23 21:44:06,202] 179 root - INFO - Data ingestion started
+[2026-12-23 21:44:06,379] 105 databricks.sql.client - WARNING - [WARN] pyarrow is not installed by default since databricks-sql-connector 4.0.0,any arrow specific api (e.g. fetchmany_arrow) and cloud fetch will be disabled.If you need these features, please run pip install pyarrow or pip install databricks-sql-connector[pyarrow] to install
+[2026-12-23 21:44:06,676] 360 databricks.sql.auth.retry - INFO - Received status code 403 for POST request
+[2026-12-23 21:44:06,676] 242 databricks.sql.auth.thrift_http_client - INFO - HTTP Response with status code 403, message: Forbidden
+[2026-12-23 21:44:06,677] 525 databricks.sql.backend.thrift_backend - ERROR - ThriftBackend.attempt_request: Exception: 
+[2026-12-23 21:44:06,677] 393 databricks.sql.backend.thrift_backend - INFO - Error during request to server. : {"method": "OpenSession", "session-id": null, "query-id": null, "http-code": 403, "error-message": "", "original-exception": "", "no-retry-reason": "non-retryable error", "bounded-retry-delay": null, "attempt": "1/30", "elapsed-seconds": "0.25890493392944336/900.0"}
+[2026-12-23 21:44:06,803] 360 databricks.sql.auth.retry - INFO - Received status code 403 for POST request

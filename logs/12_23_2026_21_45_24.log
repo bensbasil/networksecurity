@@ -1,0 +1,22 @@
+[2026-12-23 21:45:24,060] 22 networksecurity.logging.logger - INFO - Logging system initialized successfully
+[2026-12-23 21:45:26,576] 22 root - INFO - Initiate the data ingestion
+[2026-12-23 21:45:26,576] 179 root - INFO - Data ingestion started
+[2026-12-23 21:45:26,783] 105 databricks.sql.client - WARNING - [WARN] pyarrow is not installed by default since databricks-sql-connector 4.0.0,any arrow specific api (e.g. fetchmany_arrow) and cloud fetch will be disabled.If you need these features, please run pip install pyarrow or pip install databricks-sql-connector[pyarrow] to install
+[2026-12-23 21:45:28,225] 360 databricks.sql.auth.retry - INFO - Received status code 200 for POST request
+[2026-12-23 21:45:28,225] 242 databricks.sql.auth.thrift_http_client - INFO - HTTP Response with status code 200, message: OK
+[2026-12-23 21:45:28,227] 505 databricks.sql.session - INFO - Successfully opened session 01f1feec-1167-1787-a056-db33b0c5a17f
+[2026-12-23 21:45:29,514] 360 databricks.sql.auth.retry - INFO - Received status code 200 for GET request
+[2026-12-23 21:45:33,346] 360 databricks.sql.auth.retry - INFO - Received status code 200 for POST request
+[2026-12-23 21:45:33,346] 242 databricks.sql.auth.thrift_http_client - INFO - HTTP Response with status code 200, message: OK
+[2026-12-23 21:45:55,329] 562 databricks.sql.session - INFO - Closing session 01f1feec-1167-1787-a056-db33b0c5a17f
+[2026-12-23 21:45:55,679] 360 databricks.sql.auth.retry - INFO - Received status code 200 for POST request
+[2026-12-23 21:45:55,679] 242 databricks.sql.auth.thrift_http_client - INFO - HTTP Response with status code 200, message: OK
+[2026-12-23 21:45:56,515] 143 root - INFO - Feature store export completed
+[2026-12-23 21:45:57,082] 360 databricks.sql.auth.retry - INFO - Received status code 200 for POST request
+[2026-12-23 21:45:57,334] 172 root - INFO - Train and test datasets created successfully
+[2026-12-23 21:45:57,342] 24 root - INFO - Data Initiation Completed
+[2026-12-23 21:45:57,344] 27 root - INFO - Initiate the data Validation
+[2026-12-23 21:45:57,470] 44 root - INFO - Required number of columns: 50
+[2026-12-23 21:45:57,470] 48 root - INFO - Dataframe number of columns: 112
+[2026-12-23 21:45:57,470] 44 root - INFO - Required number of columns: 50
+[2026-12-23 21:45:57,470] 48 root - INFO - Dataframe number of columns: 112

@@ -62,6 +62,24 @@ class DataIngestionConfig:
             training_pipeline.DATA_INGESTION_DATABASE_NAME
         )
 
+        self.data_source: str = os.getenv("DATA_SOURCE", "csv").strip().lower()
+        self.dataset_path: str = os.path.abspath(
+            os.getenv(
+                "DATASET_PATH",
+                os.path.join("Network_Data", training_pipeline.FILE_NAME),
+            )
+        )
+        self.databricks_catalog: str = os.getenv(
+            "DATABRICKS_CATALOG", ""
+        ).strip()
+        self.databricks_schema: str = os.getenv(
+            "DATABRICKS_SCHEMA", ""
+        ).strip()
+        self.databricks_table: str = os.getenv(
+            "DATABRICKS_TABLE", ""
+        ).strip()
+
+
 class DataValidationConfig:
     def __init__(
         self,

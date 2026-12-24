@@ -1,22 +1,23 @@
 import os
-
+import ssl
 from dotenv import load_dotenv
 from pymongo import MongoClient
 
 load_dotenv()
 
-MONGO_DB_URL = os.getenv("MONGO_DB_URL")
-if not MONGO_DB_URL:
-    raise ValueError("MONGO_DB_URL is missing from environment variables")
+uri = os.getenv("MONGO_DB_URL")
 
-client = MongoClient(MONGO_DB_URL)
+client = MongoClient(
+    uri,
+    serverSelectionTimeoutMS=10000
+)
 
 try:
-    client.admin.command("ping")
-    print("Connected successfully")
+    print(client.admin.command("ping"))
+    print("MongoDB connection successful!")
 
 except Exception as e:
-    raise Exception(f"The following error occurred: {e}") from e
+    print(type(e).__name__, e)
 
 finally:
     client.close()

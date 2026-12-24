@@ -1,4 +1,5 @@
 python-dotenv
+databricks-sql-connector
 pandas
 numpy
 pymongo

@@ -1,0 +1,3 @@
+[2026-12-23 17:46:25,018] 22 networksecurity.logging.logger - INFO - Logging system initialized successfully
+[2026-12-23 17:46:27,503] 22 root - INFO - Initiate the data ingestion
+[2026-12-23 17:46:27,503] 107 root - INFO - Data ingestion started
